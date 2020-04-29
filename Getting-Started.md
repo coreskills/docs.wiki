@@ -1,17 +1,18 @@
 # Overview
-This page explains how to get started with CoreSkills. You will learn about how your CoreSkills account is configured in Github and also how to configure interview assignments for your candidates.
+This page explains how to get started with CoreSkills. Here you can find information about how your CoreSkills account is configured and also how you can configure and send out interview assignments to your candidates.
 
 # Prerequisites
 The only requirement is an [active subscription with CoreSkills](https://coreskills.dev/signup.html).
 
-# Github Account
-When you sign up with [CoreSkills](https://coreskills.dev) you get a dedicated Github Organization that becomes the home of your tech assignments.
+# Github Org
+When you sign up with [CoreSkills](https://coreskills.dev), you get access to a dedicated Github Organization that becomes the home of your tech interview process.
 
-## Challenge Catalog
+# Challenge Catalog
+From the start, you can find the challenge library under the challenge-library repository. That is where you can find all available CoreSkills interview projects. Each of the projects gets through a continuous process of user testing to improve the quality of tech assessment.
 
-From the start, you will find the challenge-catalog repository there which, as you probably guessed, is where all available CoreSkills challenges reside.
+Feel free to browse around to see what's available. If you have questions about any assignments, don't hesitate to create an issue describing your question.
 
-Feel free to browse around to see what's available. If you have questions about some assignment, don't hesitate to create an issue describing them on the challenge-catalog repository.
+Additionally, to achieve even better results, each of your open roles gets an interview assignment configured according to your target criteria. Such personalized experience is what distinguishes CoreSkills from other interviewing platforms.
 
 ## Coding Interview Pipeline
 
