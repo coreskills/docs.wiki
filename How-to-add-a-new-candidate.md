@@ -25,7 +25,7 @@ _An example of a template issue._
 By default, only members of your Github org have access to the candidate repositories.
 To share repository access with your candidates, navigate to "Settings" -> "Manage access" -> "Invite teams or people". Here you can either input your candidate's email address or Github username.
 
-<img src="https://github.com/coreskills/wiki/blob/master/assets/invite.png" width="400">
+<img src="https://github.com/coreskills/wiki/blob/master/assets/invite-user.png" width="400">
 
 _An invitation popup._
 
