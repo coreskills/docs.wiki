@@ -1,4 +1,6 @@
-<img src="https://github.com/coreskills/wiki/blob/master/assets/logo.png" width="500">
+<a href="https://coreskills.dev">
+  <img src="https://github.com/coreskills/wiki/blob/master/assets/logo.png" width="500">
+</a>
 
 # Overview
 
