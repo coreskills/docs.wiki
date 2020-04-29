@@ -1,4 +1,10 @@
-# CoreSkills Setup
+# Overview
+This page explains how to get started with CoreSkills. You will learn about how your CoreSkills account is configured in Github and also how to configure interview assignments for your candidates.
+
+# Prerequisites
+The only requirement is to be [signed up with CoreSkills](https://coreskills.dev/signup.html).
+
+# Github Account
 When you sign up with [CoreSkills](https://coreskills.dev) you get a dedicated Github Organization that becomes the home of your tech assignments.
 
 ## Challenge Catalog
