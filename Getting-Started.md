@@ -23,3 +23,6 @@ It starts with using the corresponding challenge template repository to generate
 This you can do under repository "Settings" -> "Manage access" -> "Invite teams or people". You'll either need to specify their email or Github account name in the popup.
 <insert_image>
 After you've done this, your candidate will receive a notification over email saying that they've been granted access to the assignment repository and they can start working on it right away.
+
+### Step 3. Add the candidate to the Interview Pipeline view.
+You'd do this to keep track of the candidate's progress with their assignment. Use either their name or email as the issue title to easily grasp the current state of the pipeline. 
