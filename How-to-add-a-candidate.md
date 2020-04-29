@@ -1,1 +1,27 @@
-TBD
+# Overview
+This page explains how to send a CoreSkills assignment to a new candidate.
+
+# Prerequisites
+The only requirement is a configured CoreSkills account. Please refer to the [Getting Started](https://github.com/coreskills/wiki/wiki/Getting-Started) for more information regarding how to set it up.
+
+# Adding a new candidate
+## Step 1. Generate a new repository with the target challenge
+For this, you need to locate the corresponding template repository, press "Use this template" and finish creating a new repository.
+<insert_image>
+
+Use the email address of your candidate as the name of the repository to facilitate a well-organized structure of your Github Org.
+
+## Step 2. Create an issue with the challenge description
+Using the issue template provided in the newly created repository, create a new issue. The candidate should use this issue to understand the assignment requirements.
+<insert_image>
+
+## Step 3. Grant access
+By default, only members of your Github org have access to the candidate repositories.
+To share repository access with your candidates, navigate to "Settings" -> "Manage access" -> "Invite teams or people". Here you can either your candidate's email address or Github username.
+<insert_image>
+
+After you've done this, your candidate should receive a welcome email for joining the assignment repository, and they can start working right away.
+
+## Step 4. Add the candidate to the Candidate Pipeline.
+Create a new issue on the candidate pipeline. 
+Use their name as the issue title. 
