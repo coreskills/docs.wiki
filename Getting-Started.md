@@ -13,3 +13,13 @@ As a CoreSkills interview is a multi-step process it comes handy to have a way o
 
 ## Challenge Template Repository
 With CoreSkills, you get a repository with a customized assignment for every position you're hiring. This way it's easy to collect feedback and evolve the challenge itself in one place only. The way you'd do it is by creating an issue on this repository.
+
+## Adding a new candidate
+### Step 1. Generate an assignment repo for the candidate
+It starts with using the corresponding challenge template repository to generate a new repository for the candidate. You can do it by navigating to the template repository and pressing the "Use this template" button.
+<insert_image>
+
+### Step 2. Grant access to the candidate
+This you can do under repository "Settings" -> "Manage access" -> "Invite teams or people". You'll either need to specify their email or Github account name in the popup.
+<insert_image>
+After you've done this, your candidate will receive a notification over email saying that they've been granted access to the assignment repository and they can start working on it right away.
