@@ -12,4 +12,4 @@ Feel free to browse around to see what's available. If you have questions about 
 As a CoreSkills interview is a multi-step process it comes handy to have a way of tracking where each of your candidates stands with their assignment. For that purpose, we'll set up an initial interview pipeline that you can use as a reference and you and find it under the `Projects` tab in your Github organization. Take a look at [this example](https://github.com/orgs/coreskills/projects/1) that conveys the idea.
 
 ## Challenge Template Repository
-TBD
+With CoreSkills, you get a repository with a customized assignment for every position you're hiring. This way it's easy to collect feedback and evolve the challenge itself in one place only. The way you'd do it is by creating an issue on this repository.
