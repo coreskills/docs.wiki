@@ -1,4 +1,2 @@
-Welcome to the CoreSkills wiki!
-
-Here is what you can find here:
-* [Getting Started with CoreSkills](https://github.com/coreskills/wiki/wiki/Getting-Started)
+[[https://github.com/coreskills/wiki/blob/master/assets/logo.png|alt=CoreSkills Logo]]
+* [Getting Started](https://github.com/coreskills/wiki/wiki/Getting-Started)
