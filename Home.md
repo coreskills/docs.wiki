@@ -1,4 +1,4 @@
-[[https://github.com/coreskills/wiki/blob/master/assets/logo.png|alt=CoreSkills Logo]]
+<img src="https://github.com/coreskills/wiki/blob/master/assets/logo.png" width="500">
 
 # Overview
 
