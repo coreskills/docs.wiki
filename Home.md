@@ -7,3 +7,4 @@ Welcome to the CoreSkills Wiki! You can find an overview of the available conten
 # Table of contents
 
 * [Getting Started](https://github.com/coreskills/wiki/wiki/Getting-Started)
+* [How to add a candidate](https://github.com/coreskills/wiki/wiki/Adding-Candidates)
