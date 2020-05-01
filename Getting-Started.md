@@ -8,9 +8,9 @@ The only requirement is an [active subscription with CoreSkills](https://coreski
 When you sign up with [CoreSkills](https://coreskills.dev), you get access to a dedicated Github Organization that becomes the home of your coding interviews.
 
 # Challenge Catalog
-From the start, you can find the challenge library under the challenge-library repository. That is where you can find all available CoreSkills interview projects. Each of the projects gets through a continuous process of user testing to improve the quality of tech assessment.
+From the start, you can find the challenge library under the challenge-library repository. That is where all available CoreSkills interview challenges are located.
 
-Feel free to browse around to see what's available. If you have questions about any assignments, don't hesitate to create an issue describing your question.
+Feel free to browse around to see what's available. If you have questions about the challenges, don't hesitate to create an issue describing your question.
 
 Additionally, to achieve even better results, each of your open roles gets an interview assignment configured according to your target criteria. Such personalized experience is what distinguishes CoreSkills from other interviewing platforms.
 
