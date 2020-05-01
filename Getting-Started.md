@@ -2,7 +2,7 @@
 This page explains how to get started with CoreSkills. Here you can find information about how your CoreSkills account is configured and also how you can configure and send out interview assignments to your candidates.
 
 # Prerequisites
-The only requirement is an [active subscription with CoreSkills](https://coreskills.dev/signup.html).
+The only requirement is an [active subscription with CoreSkills](https://coreskills.dev/pricing.html).
 
 # Github Org
 When you sign up with [CoreSkills](https://coreskills.dev), you get access to a dedicated Github Organization that becomes the home of your tech interview process.
