@@ -10,4 +10,4 @@ Welcome to the CoreSkills Wiki! You can find an overview of the available conten
 
 * [Getting Started](https://github.com/coreskills/wiki/wiki/Getting-Started)
 * [How to add a new candidate](https://github.com/coreskills/wiki/wiki/How-to-add-a-new-candidate)
-* [Assessment Scale]()
+* [CoreSkills Assessment Scale]()
