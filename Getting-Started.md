@@ -5,7 +5,7 @@ This page explains how to get started with CoreSkills. Here you can find informa
 The only requirement is an [active subscription with CoreSkills](https://coreskills.dev/pricing.html).
 
 # Github Org
-When you sign up with [CoreSkills](https://coreskills.dev), you get access to a dedicated Github Organization that becomes the home of your tech interview process.
+When you sign up with [CoreSkills](https://coreskills.dev), you get access to a dedicated Github Organization that becomes the home of your tech interviews.
 
 # Challenge Catalog
 From the start, you can find the challenge library under the challenge-library repository. That is where you can find all available CoreSkills interview projects. Each of the projects gets through a continuous process of user testing to improve the quality of tech assessment.
