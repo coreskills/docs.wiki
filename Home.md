@@ -15,4 +15,4 @@ The docs are organized as a set of how-to guides. Each guide explains one task e
 # How-Tos
 * [Get familiar with your CoreSkills account](https://github.com/coreskills/wiki/wiki/Your-CoreSkills-Account)
 * [Import a challenge from the library](https://github.com/coreskills/wiki/wiki/Import-Challenge)
-* [Add a new candidate](https://github.com/coreskills/wiki/wiki/Add-Candidate)
+* [Invite a candidate](https://github.com/coreskills/wiki/wiki/Invite-Candidate)
