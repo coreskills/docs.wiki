@@ -8,3 +8,13 @@ Here's what you can do with it.
 
 ## Invite Your Teammates
 <img src="https://github.com/coreskills/docs/raw/master/assets/invite-teammates.png" width="800">
+
+## Track your candidates' progress
+Go to 'Projects'.
+<Insert screenshot>
+
+Click on 'Candidates'.
+<Insert screenshot>
+
+Here's a view for you to see who's doing what.
+<Insert screenshot>
