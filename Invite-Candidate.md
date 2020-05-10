@@ -1,8 +1,21 @@
 # Overview
-This page explains how to send a CoreSkills assignment to a new candidate.
+This page explains how to invite a candidate to complete a CoreSkills assignment.
 
-# Prerequisites
-The only requirement is a configured CoreSkills account. Please refer to the [Getting Started](https://github.com/coreskills/wiki/wiki/Getting-Started) for more information regarding how to set it up.
+# How-To
+### Go to 'Projects'
+TBD
+
+### Select 'Candidates'
+TBD
+
+### Add a new card
+TBD
+
+### Convert the card into a ticket
+TBD
+TBD
+
+------
 
 # Adding a new candidate
 ## Step 1. Generate a new repository with the target challenge
