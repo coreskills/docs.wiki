@@ -2,7 +2,7 @@
 This page walks you through the CoreSkills setup with Github.
 
 # Your Github Org
-When you sign up with CoreSkills, you get a dedicated Github Organization that becomes your CoreSkills account.
+When you sign up with CoreSkills, you get a dedicated Github Organization that becomes your CoreSkills account. You'll get a link on your CoreSkills signup.
 
 Here's what you can do with it.
 
