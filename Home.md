@@ -4,10 +4,15 @@
 
 # Overview
 
-Welcome to the CoreSkills Wiki! You can find an overview of the available content in the section below.
+Welcome to the CoreSkills Docs! Here you'll find all you need to know to start interviewing with CoreSkills.
 
-# Table of contents
+# Why Github?
+CoreSkills is at the beginning of its journey and right now our focus is on evolving the product core, i.e. the challenge library. For everything else, we're currently using other tools such as Github.
 
+# Docs Structure
+The docs are organized as a set of how-to guides. Each guide explains one task exactly.
+
+# How-Tos
 * [Getting Started](https://github.com/coreskills/wiki/wiki/Getting-Started)
 * [How to add a new candidate](https://github.com/coreskills/wiki/wiki/How-to-add-a-new-candidate)
 * [CoreSkills Assessment Scale]()
