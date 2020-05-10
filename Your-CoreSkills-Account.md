@@ -6,4 +6,5 @@ When you sign up with CoreSkills, you get a dedicated Github Organization that b
 
 Here's what you can do with it.
 
-# Invite Your Teammates
+## Invite Your Teammates
+<img src="https://github.com/coreskills/docs/raw/master/assets/invite-teammates.png" width="800">
