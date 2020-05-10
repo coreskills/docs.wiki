@@ -13,6 +13,6 @@ CoreSkills is at the beginning of its journey and right now our focus is on evol
 The docs are organized as a set of how-to guides. Each guide explains one task exactly.
 
 # How-Tos
-* [Getting Started](https://github.com/coreskills/wiki/wiki/Getting-Started)
+* [Get familiar with your CoreSkills account](https://github.com/coreskills/wiki/wiki/Your-CoreSkills-Account)
 * [How to add a new candidate](https://github.com/coreskills/wiki/wiki/How-to-add-a-new-candidate)
 * [CoreSkills Assessment Scale]()
