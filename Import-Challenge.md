@@ -16,6 +16,6 @@ This page explains how you can import a challenge from the CoreSkills Challenge 
 ### Import the challenge
 <img src="https://github.com/coreskills/docs/raw/master/assets/import-challenge.png" width="800">
 
-### When done, the challenge appears in your Github Org.
+### Well done, the challenge is in your Github Org.
 <img src="https://github.com/coreskills/docs/raw/master/assets/imported-challenge.png" width="800">
 
