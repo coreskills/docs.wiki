@@ -22,3 +22,9 @@ Each of these is a critical piece every CoreSkills assignment has.
 As simple as adding them as a collaborator on the repo.
 
 <img src="https://firebasestorage.googleapis.com/v0/b/coreskills-d99ea.appspot.com/o/assets%2Fdemo%2Finvite-candidate.png?alt=media&token=086666c6-d62f-4c2b-a871-a69646c6c47b" width="700">
+
+## Tracking candidates' progress
+Use the "Candidates" view.
+
+<img src="https://firebasestorage.googleapis.com/v0/b/coreskills-d99ea.appspot.com/o/assets%2Fdemo%2Fcandidates-progress.png?alt=media&token=4f13faa8-72ca-42f0-908f-936b7c7e00cb
+">
