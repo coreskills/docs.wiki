@@ -17,3 +17,8 @@ Note the structure:
 - Evaluation Rubric
 
 Each of these is a critical piece every CoreSkills assignment has.
+
+## Inviting a candidate
+As simple as adding them as a collaborator on the repo.
+
+<img src="https://firebasestorage.googleapis.com/v0/b/coreskills-d99ea.appspot.com/o/assets%2Fdemo%2Finvite-candidate.png?alt=media&token=086666c6-d62f-4c2b-a871-a69646c6c47b" width="700">
