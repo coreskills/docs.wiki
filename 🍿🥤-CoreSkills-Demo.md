@@ -28,6 +28,13 @@ Conduct fully-fledged code reviews using Github tools.
 
 <img src="https://firebasestorage.googleapis.com/v0/b/coreskills-d99ea.appspot.com/o/assets%2Fdemo%2Fcode-review.png?alt=media&token=526db49e-33aa-4346-a649-1bde7dacf114" width="600">
 
+Use code review instructions to know what to focus on.
+...
+
+## Filling in interview results
+Use evaluation rubrics included in each assignment.
+...
+
 
 ## Tracking candidates' progress
 Use the "Candidates" view.
