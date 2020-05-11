@@ -24,16 +24,15 @@ As simple as adding them as a collaborator on the repo.
 <img src="https://firebasestorage.googleapis.com/v0/b/coreskills-d99ea.appspot.com/o/assets%2Fdemo%2Finvite-candidate.png?alt=media&token=086666c6-d62f-4c2b-a871-a69646c6c47b" width="700">
 
 ## Reviewing candidates' submissions
-Conduct fully-fledged code reviews using Github tools.
+Conduct fully-fledged code reviews using Github tools. Use code review instructions to know what to focus on.
 
 <img src="https://firebasestorage.googleapis.com/v0/b/coreskills-d99ea.appspot.com/o/assets%2Fdemo%2Fcode-review.png?alt=media&token=526db49e-33aa-4346-a649-1bde7dacf114" width="600">
 
-Use code review instructions to know what to focus on.
-...
+<img src="https://firebasestorage.googleapis.com/v0/b/coreskills-d99ea.appspot.com/o/assets%2Fdemo%2Fcode-review-instructions.png?alt=media&token=55655b7d-77b1-4c14-9e58-9cd9f71ea2cb" width="700">
 
 ## Filling in interview results
 Use evaluation rubrics included in each assignment.
-...
+<img src="https://firebasestorage.googleapis.com/v0/b/coreskills-d99ea.appspot.com/o/assets%2Fdemo%2Fevaluation-rubric.png?alt=media&token=587d3a2a-8dc1-446c-baef-25c0eed940a6" width="700">
 
 
 ## Tracking candidates' progress
