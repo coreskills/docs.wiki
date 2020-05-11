@@ -34,9 +34,7 @@ Conduct fully-fledged code reviews using Github tools. Use code review instructi
 Use evaluation rubrics included in each assignment.
 <img src="https://firebasestorage.googleapis.com/v0/b/coreskills-d99ea.appspot.com/o/assets%2Fdemo%2Fevaluation-rubric.png?alt=media&token=587d3a2a-8dc1-446c-baef-25c0eed940a6" width="700">
 
-
 ## Tracking candidates' progress
 Use the "Candidates" view.
 
-<img src="https://firebasestorage.googleapis.com/v0/b/coreskills-d99ea.appspot.com/o/assets%2Fdemo%2Fcandidates-progress.png?alt=media&token=4f13faa8-72ca-42f0-908f-936b7c7e00cb
-">
+<img src="https://firebasestorage.googleapis.com/v0/b/coreskills-d99ea.appspot.com/o/assets%2Fdemo%2Fcandidates.png?alt=media&token=309766e1-e587-4191-a446-fc734a820de7">
