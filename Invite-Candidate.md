@@ -2,11 +2,8 @@
 This page explains how to invite a candidate to complete a CoreSkills assignment.
 
 # How-To
-### Go to 'Projects'
-TBD
-
-### Select 'Candidates'
-TBD
+### Go to the "Candidates" board
+<img src="https://github.com/coreskills/wiki/blob/master/assets/candidate-pipeline.png" width="1000">
 
 ### Add a new card
 TBD
