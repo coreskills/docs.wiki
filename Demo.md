@@ -5,11 +5,15 @@ Thanks for checking out the CoreSkills demo!
 Yeap, you got it right, it's a Github Wiki. Why? CoreSkills is at an early stage, and right now, our focus is at evolving the product core, i.e., the assignment library. However, it doesn't mean that this demo is inferior in any way.
 
 Without further ado, let's get right to it.
-Assignment Library
-When you interview developers, you need high-quality assignments. Let's take a look at "Account Management API - Level 1". Note the structure:
-Boilerplate
-Target Level
-Expected Completion Time
-Tasks
-Evaluation Rubric
+
+## Assignment Library
+When you interview developers, you need high-quality assignments. Let's take a look at [Account Management API - Level 1](https://github.com/coreskills/account-management-api-level-1/wiki). 
+
+Note the structure:
+- Boilerplate
+- Target Level
+- Expected Completion Time
+- Tasks
+- Evaluation Rubric
+
 Each of these is a critical piece every CoreSkills assignment has.
