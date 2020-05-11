@@ -23,6 +23,12 @@ As simple as adding them as a collaborator on the repo.
 
 <img src="https://firebasestorage.googleapis.com/v0/b/coreskills-d99ea.appspot.com/o/assets%2Fdemo%2Finvite-candidate.png?alt=media&token=086666c6-d62f-4c2b-a871-a69646c6c47b" width="700">
 
+## Reviewing candidates' submissions
+Conduct fully-fledged code reviews using Github tools.
+
+<img src="https://firebasestorage.googleapis.com/v0/b/coreskills-d99ea.appspot.com/o/assets%2Fdemo%2Fcode-review.png?alt=media&token=526db49e-33aa-4346-a649-1bde7dacf114" width="600">
+
+
 ## Tracking candidates' progress
 Use the "Candidates" view.
 
