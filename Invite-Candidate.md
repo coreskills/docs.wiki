@@ -2,19 +2,6 @@
 This page explains how to invite a candidate to complete a CoreSkills assignment.
 
 # How-To
-### Go to the "Candidates" board
-<img src="https://github.com/coreskills/wiki/blob/master/assets/candidate-pipeline.png" width="1000">
-
-### Add a new card
-TBD
-
-### Convert the card into a ticket
-TBD
-TBD
-
-------
-
-# Adding a new candidate
 ## Step 1. Generate a new repository with the target challenge
 For this, you need to locate the corresponding template repository, press "Use this template" and finish creating a new repository.
 
