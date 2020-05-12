@@ -40,7 +40,3 @@ To share repository access with your candidates, navigate to "Settings" -> "Mana
 _An invitation popup._
 
 After you've done this, your candidate should receive a welcome email for joining the assignment repository, and they can start working right away.
-
-## Step 4. Add the candidate to the Candidate Pipeline.
-Create a new issue on the candidate pipeline. 
-Use their name as the issue title. 
