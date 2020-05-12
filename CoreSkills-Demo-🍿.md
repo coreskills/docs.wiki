@@ -2,8 +2,7 @@ Hi there! ✌️
 
 Thanks for checking out the CoreSkills demo!
 
-Yeap, you got it right, it's a Github Wiki. Why? CoreSkills is at an early stage, and right now, our focus is at evolving the product core, i.e., the assignment library. However, it doesn't mean that this demo is inferior in any way.
-
+Yeap, you got it right, it's a Github Wiki. Why? CoreSkills is at an early stage, and right now, our focus is at evolving the product core, i.e., the assignment library.
 Without further ado, let's get right to it.
 
 ## Assignment Library
